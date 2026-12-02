@@ -70,6 +70,7 @@ function route(first) {
   $('tracksView').hidden = !tracks;
   $('missingView').hidden = !missing;
   $('settingsView').hidden = !settings;
+  document.querySelector('.dock')?.classList.toggle('dock--hidden', settings);
   $('albumsView').hidden = !albums;
   $('libraryView').hidden = !library;
   $('trackerView').hidden = !trackerPg;

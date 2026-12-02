@@ -5,6 +5,12 @@
   background: var(--panel); border: 1px solid var(--line);
   backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
   box-shadow: 0 10px 40px rgba(0, 0, 0, .6);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s ease;
+}
+.dock--hidden {
+  transform: translateX(-50%) translateY(calc(100% + 20px));
+  opacity: 0;
+  pointer-events: none;
 }
 .dock .cv {
   width: 48px; height: 48px; border-radius: 50%; overflow: hidden; flex: none;

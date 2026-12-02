@@ -139,3 +139,12 @@ button.abt-rel:hover, button.abt-rel:focus-visible { background: rgba(255, 255, 
   .abt-count { font-size: .72rem; }
   .abt-ev { gap: 14px; }
 }
+
+.oss-card { gap: 0; overflow: hidden; padding: 0; background: var(--panel2); border: 1px solid var(--line); border-radius: 16px; }
+.oss-cover { width: 100%; height: 200px; object-fit: cover; object-position: top; display: block; }
+.oss-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+.oss-body strong { font-size: 1rem; }
+.oss-body p { margin: 0; font-size: .85rem; color: var(--muted); line-height: 1.5; }
+.oss-link { display: inline-flex; align-items: center; gap: 7px; align-self: flex-start; padding: 8px 16px; border-radius: 999px; font-size: .82rem; font-weight: 600; text-decoration: none; color: var(--text); background: var(--panel3, var(--panel2)); border: 1px solid var(--line); transition: background .15s, border-color .15s; }
+.oss-link:hover { background: rgba(var(--accent-rgb), .12); border-color: rgba(var(--accent-rgb), .4); }
+.oss-link svg { width: 16px; height: 16px; flex: none; }
