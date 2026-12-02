@@ -322,3 +322,4 @@ export function initSearch() {
   on('trackchange', () => { if (showingResults) markPlaying(); });
   on('popup', (who) => { if (who !== 'search') close(false); });
 }
+ 

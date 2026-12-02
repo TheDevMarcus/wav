@@ -100,3 +100,4 @@
 }
 .ovcover.tilting { will-change: transform; }
 @media (prefers-reduced-motion: reduce) { .ovcover { transform: none !important; } }
+ 

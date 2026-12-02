@@ -143,3 +143,4 @@ export function initEdgeGlow() {
   });
   on('glowsettings', apply);
 }
+ 

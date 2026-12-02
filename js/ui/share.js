@@ -54,3 +54,4 @@ export function songFromUrl() {
 export function initShare() {
   on('rendered', openPending);
 }
+ 

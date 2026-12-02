@@ -247,3 +247,4 @@ export function entryRow(x, opts = {}) {
 export const onSiteCount = () => (data ? data.songs.filter((e) => e.onSite).length : 0);
 export const isTrackerReady = () => !!data;
 export function playTrack(t) { return state.tracks.indexOf(t); }
+ 

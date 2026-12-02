@@ -41,3 +41,4 @@
   display: grid; place-items: center; font-size: 1.4rem; line-height: 1; color: var(--muted);
 }
 .note .x:hover { color: var(--text); background: var(--panel2); }
+ 

@@ -11,3 +11,4 @@ contextBridge.exposeInMainWorld('wavDesktop', {
     set: (on) => ipcRenderer.invoke('launcher:set', !!on)
   }
 });
+ 

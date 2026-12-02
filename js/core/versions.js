@@ -65,3 +65,4 @@ export function collapseVersions(list) {
 }
 
 export const releasedOf = (t) => (t.vgroup ? t.vgroup.find(isReleased) || null : null);
+ 

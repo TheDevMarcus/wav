@@ -22,3 +22,4 @@ export function on(evt, fn) {
 export function emit(evt, data) {
   (handlers[evt] || []).forEach((fn) => fn(data));
 }
+ 

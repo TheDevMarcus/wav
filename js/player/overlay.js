@@ -295,3 +295,4 @@ export function initOverlay() {
   $('dock-info').onclick = ovOpen;
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') ovClose(); });
 }
+ 

@@ -101,3 +101,4 @@ export function deletePlaylist(id) {
   lib.playlists = lib.playlists.filter((p) => p.id !== id);
   save();
 }
+ 

@@ -265,3 +265,4 @@ export class Accounts extends DurableObject {
     return this.sql.exec('SELECT 1 FROM users WHERE uname = ?', String(name || '').trim().toLowerCase()).toArray().length > 0;
   }
 }
+ 

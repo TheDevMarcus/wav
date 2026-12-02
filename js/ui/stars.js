@@ -154,3 +154,4 @@ export function drawStaticStars(cv) {
   staticCanvas = cv;
   paintStatic();
 }
+ 

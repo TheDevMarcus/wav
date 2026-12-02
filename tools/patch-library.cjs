@@ -110,3 +110,4 @@ patch('js/main.js', [
 
 console.log(bad ? bad + ' patch(es) missing' : 'all patches applied');
 process.exitCode = bad ? 1 : 0;
+ 

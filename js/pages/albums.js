@@ -310,3 +310,4 @@ export function initAlbums() {
     document.querySelectorAll('.atrbtn').forEach((b) => b.classList.toggle('on', Number(b.dataset.id) === state.cur));
   });
 }
+ 

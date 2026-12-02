@@ -63,3 +63,4 @@ export class Hub extends DurableObject {
   async webSocketClose(ws) { const a = ws.deserializeAttachment() || {}; try { ws.close(); } catch (e) {} if (a.uid) this.push(a.uid); }
   async webSocketError(ws) { const a = ws.deserializeAttachment() || {}; if (a.uid) this.push(a.uid); }
 }
+ 

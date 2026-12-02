@@ -147,3 +147,4 @@ html.no-anim .stg *, html.no-anim .stg { animation: none !important; }
 html.no-anim .stg::before, html.no-anim .stg-glow { transform: none !important; }
 html.lite .stg-scene .rnbg, html.lite .stg-grain, html.lite .stg::before { display: none; }
 html.lite .stg-screen, html.lite .stg-lyrics { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(10, 8, 16, .8); }
+ 

@@ -272,3 +272,4 @@ export function initLibraryPage() {
   on('rendered', () => { if (!$('libraryView').hidden) onShowLibrary(current || path()); });
   syncHearts();
 }
+ 

@@ -42,3 +42,4 @@ The same player as the site, as an app for **Windows** and **Linux**.
 ---
 
 Fan project, not affiliated with chandol, BoyWithUke or their labels. This is a public copy of the code; private server addresses are left out.
+ 

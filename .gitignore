@@ -17,3 +17,4 @@ desktop-electron/dist/
 .env.*
 __pycache__/
 tools/lyrics-in.txt
+ 

@@ -38,3 +38,4 @@ html.noedge .edge, html.no-anim .edge, html.lite .edge { display: none; }
 .scolor::-webkit-color-swatch-wrapper { padding: 0; }
 .scolor::-webkit-color-swatch { border: 0; border-radius: 6px; }
 .scolor:disabled { opacity: 0.4; cursor: default; }
+ 

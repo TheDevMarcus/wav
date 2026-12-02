@@ -230,3 +230,4 @@ def main():
         subprocess.run(['bash', '-c', '. ~/.bashrc >/dev/null 2>&1; node tools/upload-lyrics.mjs "$0"', key], check=False)
 
 main()
+ 

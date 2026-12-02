@@ -269,3 +269,4 @@ function shutdown() {
 }
 
 module.exports = { setPresence, clear, shutdown }
+ 

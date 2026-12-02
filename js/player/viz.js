@@ -213,3 +213,4 @@ export function colorFor(url) {
     img.src = url;
   });
 }
+ 

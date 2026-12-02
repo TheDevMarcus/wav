@@ -200,3 +200,4 @@ export function openMenu(t, at, options) {
 export function menuOnRightClick(el, t, options) {
   el.addEventListener('contextmenu', (e) => { e.preventDefault(); openMenu(t, { x: e.clientX, y: e.clientY }, options); });
 }
+ 
