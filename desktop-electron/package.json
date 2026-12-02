@@ -1,6 +1,6 @@
 {
   "name": "chandol-wav-desktop",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "chandol.wav desktop player",
   "main": "main.js",
   "desktopName": "chandol-wav.desktop",
