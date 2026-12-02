@@ -326,4 +326,3 @@
 html.no-anim .etl-card, html.no-anim .etl-dot { transition: none; }
 .etl-events[hidden] { display: none; }
 @media (max-width: 480px) { .ishare span { display: none; } .ibtn2.ishare { padding: 9px 11px; } }
- 

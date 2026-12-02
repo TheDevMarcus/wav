@@ -26,4 +26,3 @@ class_name = "Hub"
 [[migrations]]
 tag = "v3"
 new_sqlite_classes = ["Hub"]
- 

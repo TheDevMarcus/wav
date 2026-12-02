@@ -66,4 +66,3 @@ for sh in wb.find('m:sheets', NS):
     index.append({'tab': name, 'file': fn, 'rows': len(rows)})
 with open(os.path.join(OUT, 'index.json'), 'w') as fh: json.dump(index, fh, ensure_ascii=False, indent=1)
 for i in index: print(f"{i['rows']:5}  {i['tab']}  -> {i['file']}")
- 

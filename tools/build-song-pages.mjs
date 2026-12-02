@@ -76,4 +76,3 @@ for (const t of tracks) {
   fs.writeFileSync(path.join(dir, slug, 'index.html'), html);
 }
 console.log('song pages:', tracks.length, '->', dir);
- 

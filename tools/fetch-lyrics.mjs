@@ -99,4 +99,3 @@ fs.writeFileSync(INDEX, JSON.stringify(have));
 const bytes = have.reduce((s, k) => { try { return s + fs.statSync(path.join(OUT, k + '.json')).size; } catch (e) { return s; } }, 0);
 console.log('\nfound', found, '| already had', skipped, '| no lyrics', missed, '| errors', failed);
 console.log('index entries', have.length, '| total', (bytes / 1024).toFixed(0), 'KB');
- 

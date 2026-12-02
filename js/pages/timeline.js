@@ -162,4 +162,3 @@ function fill(wrap, albums, artistFilter, playList) {
   });
   wrap.appendChild(ul);
 }
- 

@@ -42,4 +42,3 @@ export function r2Put(key, body, contentType, cacheControl) {
 export function r2Delete(key) {
   return signed('DELETE', key, '', {});
 }
- 

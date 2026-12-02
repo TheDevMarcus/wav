@@ -116,4 +116,3 @@ function render() {
 
 export function onShowAdmin() { render(); }
 export function initAdmin() { on('account', () => { if (!$('adminView').hidden) render(); }); }
- 

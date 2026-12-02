@@ -524,4 +524,3 @@ export function initEq() {
   applyRate();
   window.addEventListener('resize', () => { if (isOpen) draw(); });
 }
- 

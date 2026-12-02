@@ -157,4 +157,3 @@ export function initCoverTheme() {
   on('coversetting', refreshCoverTheme);
   update();
 }
- 

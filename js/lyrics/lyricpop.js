@@ -162,4 +162,3 @@ export function initLyricsPop() {
     sync(true);
   });
 }
- 

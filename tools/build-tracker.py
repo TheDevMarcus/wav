@@ -118,4 +118,3 @@ print(f'{len(songs)} songs in {len(eras)} eras -> data/tracker-index.json ({os.p
 print('eras:', ', '.join(f"{e['name']} ({e['songs']})" for e in out['eras']))
 print('with leak date:', sum(1 for s in songs if s['leakDate']), '| with file date:', sum(1 for s in songs if s['fileDate']),
       '| with alt names:', sum(1 for s in songs if s['aka']), '| tagged:', sum(1 for s in songs if s['tags']))
- 

@@ -154,4 +154,3 @@ export async function openProfile(idOrUser) {
   showAnimated(sheet);
   document.body.style.overflow = 'hidden';
 }
- 

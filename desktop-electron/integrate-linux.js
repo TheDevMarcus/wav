@@ -143,4 +143,3 @@ async function maybeIntegrate({ dialog, nativeImage, userDataDir, icon, win }) {
 }
 
 module.exports = { status, add, remove, maybeIntegrate, buildEntry, entryPath, iconPath, MARKER };
- 

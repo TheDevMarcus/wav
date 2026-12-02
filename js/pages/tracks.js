@@ -266,4 +266,3 @@ export function initTracks() {
 export function onShowTracks() {
   if (typeof renderList === 'function') renderList(false);
 }
- 

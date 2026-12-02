@@ -85,4 +85,3 @@ body:has(.lp:not([hidden])) .sd:not(.open) { opacity: 0; pointer-events: none; t
 }
 
 .lyrtry { margin: 14px auto 0; display: block; }
- 

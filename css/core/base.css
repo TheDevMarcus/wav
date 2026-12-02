@@ -60,4 +60,3 @@ footer { text-align: center; color: var(--muted); font-size: .78rem; padding: 40
 @media (max-width: 640px) {
   .pillbar { flex-wrap: wrap; justify-content: center; border-radius: 24px; }
 }
- 

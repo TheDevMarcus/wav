@@ -33,4 +33,3 @@ for hname in heads:
                  'events': [ev for i, ev in enumerate(events) if i < 3 or re.search(r'is released', ev['text'], re.I)][:6], 'trackerSongs': e.get('songs', 0)})
 json.dump(eras, open(os.path.join(ROOT, 'data/eras.json'), 'w'), indent=1, ensure_ascii=False)
 for e in eras: print(e['artist'][:4], '|', e['name'], '|', e['released'] or e['start'] or '-', '|', len(e['events']), 'events |', e['trackerSongs'], '| note:', e['note'][:50])
- 

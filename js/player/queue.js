@@ -218,4 +218,3 @@ export function initQueue() {
   });
   updateBadge();
 }
- 

@@ -36,4 +36,3 @@ await r2Put('lyrics/index.json', JSON.stringify(all), 'application/json; charset
 console.log('uploaded ' + done + '/' + want.length + ', index has ' + all.length + ' keys');
 console.log('index: ' + PUBLIC + '/lyrics/index.json');
 if (failed.length) { console.log('FAILED: ' + failed.join('; ')); process.exit(1); }
- 

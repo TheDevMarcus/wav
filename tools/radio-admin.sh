@@ -7,4 +7,3 @@ case "$1" in
   *) BODY="{\"key\":\"$KEY\",\"action\":\"$1\"}" ;;
 esac
 curl -s -X POST -H 'content-type: application/json' --data "$BODY" https://YOUR-RADIO-WORKER.YOUR-SUBDOMAIN.workers.dev/admin; echo
- 

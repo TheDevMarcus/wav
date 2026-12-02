@@ -43,4 +43,3 @@ export function censor(text) {
   if (!getAllowMild()) out = out.replace(MILD_RE, stars);
   return out;
 }
- 

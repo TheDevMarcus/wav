@@ -58,4 +58,3 @@ export function tickLyrics(at) {
   const cur = items[idx];
   if (cur) lyricsList.scrollTo({ top: cur.offsetTop - lyricsList.clientHeight / 2 + cur.offsetHeight / 2, behavior: 'smooth' });
 }
- 
